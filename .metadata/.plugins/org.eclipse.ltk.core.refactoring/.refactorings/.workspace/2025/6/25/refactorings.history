@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;jwtauthenticationserver&apos; to &apos;jwtauthentication&apos;" description="Rename resource &apos;jwtauthenticationserver&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/jwtauthenticationserver" name="jwtauthentication" stamp="1750088402306" updateReferences="true"/>
+</session>

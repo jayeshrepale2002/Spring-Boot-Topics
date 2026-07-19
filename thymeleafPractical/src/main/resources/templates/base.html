@@ -1,0 +1,16 @@
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:fragment="layout(content)">
+	
+<head>
+	<title>Base Page</title>
+	<link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+<body>
+	
+	<h1>This is the common header</h1>
+	
+	<div th:replace="${content}">
+		
+	<h1>This is the footer</h1>
+	</div>
+</body>
+</html>
